@@ -1,0 +1,6 @@
+{
+  "name": "Clearview Dental",
+  "description": "Modern dental care with transparent pricing, specialist profiles, verified patient reviews, and online appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
